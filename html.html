@@ -1,0 +1,103 @@
+<html>
+<head>
+<title>HTML Forms</title>
+
+<!-- LINK CSS -->
+<link rel="stylesheet" href="stylebaru.css">
+</head>
+
+<body id="page">
+
+<h1>HTML FORM PRACTICE</h1>
+<h2>BORANG TAPA UITM</h2>
+
+<!-- MODE BUTTONS -->
+<button onclick="darkMode()">Dark Mode</button>
+<button onclick="lightMode()">Light Mode</button>
+
+<!-- TEXT SIZE BUTTONS -->
+<button onclick="largeText()">Large Text</button>
+<button onclick="smallText()">Small Text</button>
+<button onclick="normalText()">Normal Text</button>
+
+<br><br>
+
+<!-- START NOW BUTTON -->
+<button onclick="startNow()" style="color:red; background-color:orange;">
+Start Now
+</button>
+
+<!-- FORM CONTAINER -->
+<div id="formContainer">
+<form onsubmit="return submitForm();">
+
+	<label>Full Name</label>
+	<input type="text" required placeholder="Masukkan Nama Mu"><br><br>
+	
+	<label>Enter Password</label>
+	<input type="password" required placeholder="Enter Password"><br><br>
+	
+	<label>Gender</label>
+	<input type="radio" name="gender" required> Male
+	<input type="radio" name="gender"> Female
+	<br><br>
+
+	<label>Enter Email</label>
+	<input type="email" required placeholder="Your email"><br><br>
+	
+	<label>Age</label>
+	<input type="number" min="18" max="100" required placeholder="Your Age on 2025"><br><br>
+	
+	<label>Birth Date</label>
+	<input type="date" required><br><br>
+	
+	<label>Time of Complaint</label>
+	<input type="time" required><br><br>
+	
+	<label>Category</label>
+	<select required>
+		<option value="">-- Select Category --</option>
+		<option>Student</option>
+		<option>Parent</option>
+		<option>Friend</option>
+		<option>Lecturer</option>
+		<option>Partner</option>
+	</select><br><br>
+	
+	<label>Student Part</label>
+	<select required>
+		<option value="">-- Student Part --</option>
+		<option>Part 1</option>
+		<option>Part 2</option>
+		<option>Part 3</option>
+		<option>Part 4</option>
+		<option>Part 5</option>
+	</select><br><br>
+	
+	<label>Comment</label><br>
+	<textarea rows="4" cols="30" placeholder="Enter your comment here"></textarea><br><br>
+	
+	<label>Fav Color</label>
+	<input type="color"><br><br>
+
+	<video width="560" height="315" controls autoplay loop muted>
+		<source src="GD .mp4" type="video/mp4">
+	</video>
+	<br><br>
+
+	<input type="submit">
+	<input type="reset">
+
+</form>
+</div>
+
+<!-- THANK YOU MESSAGE -->
+<div id="thankYouMessage">
+	THANK YOU FOR SUBMITTING, WE WILL SEND A RESPONSE ON YOUR EMAIL SOON
+</div>
+
+<!-- LINK JS -->
+<script src="javascript.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+body {
+	background-color: black;
+	color: pink;
+	transition: 0.3s;
+	font-size: 16px;
+}
+
+.light-mode {
+	background-color: white;
+	color: black;
+}
+
+.large-text {
+	font-size: 20px;
+}
+
+.small-text {
+	font-size: 12px;
+}
+
+button {
+	padding: 10px 15px;
+	margin: 5px;
+	cursor: pointer;
+}
+
+/* Thank you message style */
+#thankYouMessage {
+	display: none;
+	font-size: 24px;
+	color: lime;
+	margin-top: 40px;
+}
